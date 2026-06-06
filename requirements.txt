@@ -1,0 +1,13 @@
+# Fake News Detection — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# Core ML / data
+scikit-learn>=1.3.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# NLP
+nltk>=3.8.1
+
+# Web UI
+streamlit>=1.35.0
